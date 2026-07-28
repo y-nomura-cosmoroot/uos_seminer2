@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { margin: 0; }
+</style>
+</helmet>
+<div style="font-family:'Noto Sans JP','Hiragino Kaku Gothic ProN',sans-serif;color:#141432;line-height:1.6;letter-spacing:0.03em;-webkit-font-smoothing:antialiased;background:#fff;">
+
+  <!-- ===== HEADER ===== -->
+  <header style="position:fixed;top:0;left:0;right:0;height:4rem;z-index:100;background:rgba(255,255,255,0.96);backdrop-filter:blur(8px);border-bottom:1px solid #E8E8EB;">
+    <div style="max-width:1100px;margin:0 auto;height:100%;padding:0 clamp(1rem,4vw,1.5rem);display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+      <a href="#top" style="display:flex;align-items:center;gap:0.5rem;text-decoration:none;color:#141432;">
+        <span style="width:1.6rem;height:1.6rem;border-radius:0.25rem;background:#5363B4;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-family:'Manrope',sans-serif;font-weight:700;font-size:0.9rem;">M</span>
+        <span style="font-family:'Manrope',sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:0.01em;">Mandalart</span>
+      </a>
+      <nav style="display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;justify-content:flex-end;">
+        <a href="#features" style="font-size:0.8125rem;font-weight:500;color:#141432;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:border-color .15s ease;" style-hover="border-bottom-color:#626276;">機能</a>
+        <a href="#usecases" style="font-size:0.8125rem;font-weight:500;color:#141432;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:border-color .15s ease;" style-hover="border-bottom-color:#626276;">活用シーン</a>
+        <a href="#pricing" style="font-size:0.8125rem;font-weight:500;color:#141432;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:border-color .15s ease;" style-hover="border-bottom-color:#626276;">料金</a>
+        <a href="#faq" style="font-size:0.8125rem;font-weight:500;color:#141432;text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px;transition:border-color .15s ease;" style-hover="border-bottom-color:#626276;">FAQ</a>
+        <a href="#contact" style="display:inline-flex;align-items:center;border:1px solid #141432;border-radius:0.5rem;background:#141432;color:#fff;padding:0.625rem 1.25rem;font-size:0.875rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#fff;color:#141432;">お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="top" style="background:linear-gradient(135deg,#F1F3FF 0%,#fff 60%,#FFFAE7 100%);padding:8rem clamp(1rem,4vw,1.5rem) clamp(3.5rem,7vw,5rem);">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:3rem;align-items:center;">
+      <div>
+        <span style="display:inline-flex;align-items:center;gap:0.5rem;background:#C0CAFF;color:#383874;border-radius:100px;padding:0.375rem 0.875rem;font-size:0.8125rem;font-weight:600;">
+          <span style="width:6px;height:6px;border-radius:50%;background:#5363B4;"></span>目標と1on1を、ひとつに
+        </span>
+        <h1 style="font-size:clamp(1.875rem,4.5vw,2.5rem);font-weight:700;line-height:1.28;letter-spacing:0.01em;color:#141432;margin:1.25rem 0 0;">目標を、立てっぱなしにしない。<br>組織の成長を<span style="color:#5363B4;">ひと続き</span>に。</h1>
+        <p style="font-size:1.0625rem;color:#626276;line-height:1.8;margin:1.25rem 0 0;max-width:30rem;">ハイパーマンダラートで描いた目標が、1on1・分析とつながる。AI搭載で対話の準備も軽く。バラバラだった「人の成長データ」を、ひとつのプラットフォームへ。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:1.75rem;">
+          <a href="#contact" style="display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;border:1px solid #141432;border-radius:0.5rem;background:#141432;color:#fff;padding:0.875rem 2rem;font-size:1rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#fff;color:#141432;">資料を請求する</a>
+          <a href="#features" style="display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;border:1px solid #141432;border-radius:0.5rem;background:#fff;color:#141432;padding:0.875rem 2rem;font-size:1rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#141432;color:#fff;">機能を見る</a>
+        </div>
+        <sc-if value="{{ showStats }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-wrap:wrap;gap:2.5rem;margin-top:2.5rem;">
+            <div>
+              <div style="font-family:'Manrope',sans-serif;font-size:1.75rem;font-weight:700;color:#5363B4;">4</div>
+              <div style="font-size:0.8125rem;color:#626276;">機能モジュール</div>
+            </div>
+            <div>
+              <div style="font-family:'Manrope',sans-serif;font-size:1.75rem;font-weight:700;color:#5363B4;">100</div>
+              <div style="font-size:0.8125rem;color:#626276;">セルで目標分解</div>
+            </div>
+            <div>
+              <div style="font-family:'Manrope',sans-serif;font-size:1.75rem;font-weight:700;color:#5363B4;">2</div>
+              <div style="font-size:0.8125rem;color:#626276;">つの外部連携</div>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+      <div style="position:relative;">
+        <div style="aspect-ratio:4/3;border-radius:1.25rem;box-shadow:0 0 1.5rem rgba(56,56,116,0.1);background:repeating-linear-gradient(135deg,#F2F2F2 0 16px,#ededf2 16px 32px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.8125rem;letter-spacing:0.06em;">DASHBOARD SCREENSHOT</div>
+        <div style="position:absolute;bottom:-1rem;left:-1rem;background:#fff;border-radius:0.5rem;box-shadow:0 0 1.5rem rgba(56,56,116,0.1);padding:0.875rem 1.125rem;display:flex;align-items:center;gap:0.75rem;">
+          <span style="width:2.25rem;height:2.25rem;border-radius:50%;background:#A4E6C7;display:inline-flex;align-items:center;justify-content:center;color:#1a7a4a;font-weight:700;">✓</span>
+          <div>
+            <div style="font-family:'Manrope',sans-serif;font-size:1.25rem;font-weight:700;color:#141432;line-height:1;">72%</div>
+            <div style="font-size:0.75rem;color:#9393A1;margin-top:2px;">今月の達成率</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEMS ===== -->
+  <section style="background:#F9F9F9;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Problem</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">こんな課題、ありませんか？</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;">
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:0.5rem;padding:2rem 1.5rem;">
+          <span style="width:2.75rem;height:2.75rem;border-radius:50%;background:#fef2f2;display:inline-flex;align-items:center;justify-content:center;font-size:1.25rem;color:#FD7C7C;">!</span>
+          <h3 style="font-size:1rem;font-weight:600;color:#141432;margin:1rem 0 0.5rem;">目標が形骸化する</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0;">期初に立てた目標がExcelに埋もれ、振り返りは形式的に。日々の行動とつながらず、成長実感が薄い。</p>
+        </div>
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:0.5rem;padding:2rem 1.5rem;">
+          <span style="width:2.75rem;height:2.75rem;border-radius:50%;background:#fef2f2;display:inline-flex;align-items:center;justify-content:center;font-size:1.25rem;color:#FD7C7C;">!</span>
+          <h3 style="font-size:1rem;font-weight:600;color:#141432;margin:1rem 0 0.5rem;">1on1が属人化・散在する</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0;">マネージャーごとに進め方がバラバラ。記録があちこちに散らばり、異動のたびに引き継げない。</p>
+        </div>
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:0.5rem;padding:2rem 1.5rem;">
+          <span style="width:2.75rem;height:2.75rem;border-radius:50%;background:#fef2f2;display:inline-flex;align-items:center;justify-content:center;font-size:1.25rem;color:#FD7C7C;">!</span>
+          <h3 style="font-size:1rem;font-weight:600;color:#141432;margin:1rem 0 0.5rem;">ツールが分散している</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0;">目標・1on1・分析が別ツール。データが連携せず、人と組織の全体像が掴めない。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section id="features" style="padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Features</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">成長に必要な機能を、ひとつに。</h2>
+        <p style="font-size:1rem;color:#626276;max-width:640px;margin:0.75rem auto 0;line-height:1.7;">目標起点で4つのモジュールがつながり、人の成長に関わるデータを一箇所で扱えます。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:2rem;">
+
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 4px rgba(0,0,0,0.1);transition:box-shadow .2s ease,border-color .2s ease;" style-hover="box-shadow:0 0 1.5rem rgba(56,56,116,0.1);border-color:#5363B4;">
+          <div style="aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">HYPER MANDALART UI</div>
+          <div style="padding:1.5rem;">
+            <span style="display:inline-block;background:#C0CAFF;color:#383874;font-size:0.625rem;font-weight:600;letter-spacing:0.05em;padding:0.125rem 0.5rem;border-radius:0.25rem;">目標管理</span>
+            <h3 style="font-size:1.125rem;font-weight:600;color:#141432;margin:0.75rem 0 0.5rem;">ハイパーマンダラート目標管理</h3>
+            <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 0.75rem;">100セルで大目標をアクションまで分解。4段階の達成レベルと達成率ゲージで進捗を可視化。</p>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.375rem;">
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>10×10＝100セルの構造化</li>
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>月別の目標・実績管理</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 4px rgba(0,0,0,0.1);transition:box-shadow .2s ease,border-color .2s ease;" style-hover="box-shadow:0 0 1.5rem rgba(56,56,116,0.1);border-color:#5363B4;">
+          <div style="aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">1ON1 UI</div>
+          <div style="padding:1.5rem;">
+            <span style="display:inline-block;background:#A4E6C7;color:#1a7a4a;font-size:0.625rem;font-weight:600;letter-spacing:0.05em;padding:0.125rem 0.5rem;border-radius:0.25rem;">1on1</span>
+            <h3 style="font-size:1.125rem;font-weight:600;color:#141432;margin:0.75rem 0 0.5rem;">1on1ミーティング管理</h3>
+            <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 0.75rem;">事前メモ・テーマ・履歴を一気通貫。AIアイスブレイク提案とOutlook・Slack連携で準備を軽く。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin:0 0 0.75rem;">
+              <span style="display:inline-flex;align-items:center;gap:0.375rem;background:#F1F3FF;color:#383874;border-radius:100px;padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:600;">Outlook 連携</span>
+              <span style="display:inline-flex;align-items:center;gap:0.375rem;background:#4B164C;color:#fff;border-radius:100px;padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:600;">Slack 連携</span>
+            </div>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.375rem;">
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>計画・実施・振り返りを一画面</li>
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>コンディションを一覧で把握</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 4px rgba(0,0,0,0.1);transition:box-shadow .2s ease,border-color .2s ease;" style-hover="box-shadow:0 0 1.5rem rgba(56,56,116,0.1);border-color:#5363B4;">
+          <div style="aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">NOTICE UI</div>
+          <div style="padding:1.5rem;">
+            <span style="display:inline-block;background:#FFB0D6;color:#a83279;font-size:0.625rem;font-weight:600;letter-spacing:0.05em;padding:0.125rem 0.5rem;border-radius:0.25rem;">お知らせ</span>
+            <h3 style="font-size:1.125rem;font-weight:600;color:#141432;margin:0.75rem 0 0.5rem;">お知らせ・通知</h3>
+            <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 0.75rem;">Markdownエディタで作成、未読・既読を管理。通知ベルとSlackに連動して確実に届ける。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin:0 0 0.75rem;">
+              <span style="display:inline-flex;align-items:center;gap:0.375rem;background:#4A154B;color:#fff;border-radius:100px;padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:600;">Slack 通知</span>
+            </div>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.375rem;">
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>プレビュー付きエディタ</li>
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>未読・既読フィルター</li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:#fff;border:1px solid #E8E8EB;border-radius:1.25rem;overflow:hidden;box-shadow:0 0 4px rgba(0,0,0,0.1);transition:box-shadow .2s ease,border-color .2s ease;" style-hover="box-shadow:0 0 1.5rem rgba(56,56,116,0.1);border-color:#5363B4;">
+          <div style="aspect-ratio:16/9;background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">ANALYTICS UI</div>
+          <div style="padding:1.5rem;">
+            <span style="display:inline-block;background:#E8B5FB;color:#6b2fa0;font-size:0.625rem;font-weight:600;letter-spacing:0.05em;padding:0.125rem 0.5rem;border-radius:0.25rem;">分析</span>
+            <h3 style="font-size:1.125rem;font-weight:600;color:#141432;margin:0.75rem 0 0.5rem;">成長分析・ダッシュボード</h3>
+            <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 0.75rem;">月別達成率や部署横断の状況をデータで可視化。育成判断の根拠を一目で。</p>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.375rem;">
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>月別達成率の折れ線</li>
+              <li style="display:flex;gap:0.5rem;align-items:flex-start;font-size:0.8125rem;color:#626276;"><span style="width:5px;height:5px;border-radius:50%;background:#5363B4;margin-top:0.5rem;flex:none;"></span>年度間データ比較</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHT 1 : MANDALART ===== -->
+  <section style="background:#F1F3FF;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:3rem;align-items:center;">
+      <div>
+        <span style="display:inline-block;background:#C0CAFF;color:#383874;border-radius:100px;padding:0.25rem 0.75rem;font-family:'Manrope',sans-serif;font-size:0.6875rem;font-weight:600;letter-spacing:0.08em;">HIGHLIGHT 01</span>
+        <h2 style="font-size:clamp(1.25rem,2.6vw,1.5rem);font-weight:700;color:#141432;margin:1rem 0 0.75rem;">抽象的な目標を、毎日の行動まで。</h2>
+        <p style="font-size:1rem;color:#626276;line-height:1.8;margin:0 0 1.5rem;">中心の大目標を中目標へ、さらに具体的なアクションへ。ハイパーマンダラートの100セルが、立てた目標を「今日やること」に翻訳します。</p>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.75rem;">
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>大目標→中目標→アクションへ分解</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>4段階の達成レベルで進捗を記録</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>月別管理と過去月との成長ハイライト</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>ハイパーマンダラートをPNG画像で出力・共有</li>
+        </ul>
+      </div>
+      <div style="aspect-ratio:4/3;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);background:repeating-linear-gradient(135deg,#fff 0 16px,#f4f5fb 16px 32px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.8125rem;letter-spacing:0.06em;">100-CELL HYPER MANDALART (10×10)</div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHT 2 : 1ON1 ===== -->
+  <section style="padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:3rem;align-items:center;">
+      <div style="aspect-ratio:4/3;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);background:repeating-linear-gradient(135deg,#F2F2F2 0 16px,#ededf2 16px 32px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.8125rem;letter-spacing:0.06em;order:2;">1ON1 RECORD SCREEN</div>
+      <div style="order:1;">
+        <span style="display:inline-block;background:#A4E6C7;color:#1a7a4a;border-radius:100px;padding:0.25rem 0.75rem;font-family:'Manrope',sans-serif;font-size:0.6875rem;font-weight:600;letter-spacing:0.08em;">HIGHLIGHT 02</span>
+        <h2 style="font-size:clamp(1.25rem,2.6vw,1.5rem);font-weight:700;color:#141432;margin:1rem 0 0.75rem;">1on1を、やりっぱなしにしない。</h2>
+        <p style="font-size:1rem;color:#626276;line-height:1.8;margin:0 0 1.5rem;">進め方を標準化し、履歴を残す。目標の進捗を見ながら対話できるから、1on1がぐっと具体になります。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin:0 0 1.25rem;">
+          <span style="display:inline-flex;align-items:center;gap:0.375rem;background:#F1F3FF;color:#383874;border-radius:100px;padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:600;">Outlook 連携</span>
+          <span style="display:inline-flex;align-items:center;gap:0.375rem;background:#4A154B;color:#fff;border-radius:100px;padding:0.25rem 0.75rem;font-size:0.75rem;font-weight:600;">Slack 連携</span>
+        </div>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.75rem;">
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>事前メモ・テーマ・感想・履歴を一画面で</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>AIがアイスブレイクのテーマを提案</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>Outlookカレンダー・Slackと連携して予定とリマインドを届ける</li>
+          <li style="display:flex;gap:0.625rem;align-items:flex-start;font-size:0.9375rem;color:#141432;"><span style="width:1.25rem;height:1.25rem;border-radius:50%;background:#A4E6C7;color:#1a7a4a;font-size:0.75rem;display:inline-flex;align-items:center;justify-content:center;flex:none;margin-top:1px;">✓</span>異動しても履歴で引き継げる</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== USE CASES ===== -->
+  <section id="usecases" style="background:#F9F9F9;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Use Cases</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">立場に合わせて、効く。</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+        <div style="background:#fff;border:1px solid #E8E8EB;border-top:3px solid #C0CAFF;border-radius:1.25rem;padding:2rem 1.5rem;box-shadow:0 0 1.5rem rgba(56,56,116,0.1);transition:transform .2s ease;" style-hover="transform:translateY(-4px);">
+          <div style="font-family:'Manrope',sans-serif;font-size:0.6875rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">For HR</div>
+          <h3 style="font-size:1.0625rem;font-weight:600;color:#141432;margin:0.5rem 0 0.75rem;">人事・経営</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 1rem;">部署横断で達成状況・1on1実施率・コンディションを一元把握。データに基づく人材育成戦略を立て、経営会議への報告もスムーズに。</p>
+          <p style="font-size:0.8125rem;color:#9393A1;font-style:italic;border-left:2px solid #E8E8EB;padding-left:0.75rem;margin:0;">「報告資料づくりの手間が大きく減った」</p>
+        </div>
+        <div style="background:#fff;border:1px solid #E8E8EB;border-top:3px solid #FFE88F;border-radius:1.25rem;padding:2rem 1.5rem;box-shadow:0 0 1.5rem rgba(56,56,116,0.1);transition:transform .2s ease;" style-hover="transform:translateY(-4px);">
+          <div style="font-family:'Manrope',sans-serif;font-size:0.6875rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">For Manager</div>
+          <h3 style="font-size:1.0625rem;font-weight:600;color:#141432;margin:0.5rem 0 0.75rem;">マネージャー</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 1rem;">チーム全員の状態と次回1on1、目標の進捗を一画面で把握。的確にフォローでき、1on1の事前準備も短縮されます。</p>
+          <p style="font-size:0.8125rem;color:#9393A1;font-style:italic;border-left:2px solid #E8E8EB;padding-left:0.75rem;margin:0;">「フォローの抜け漏れがなくなった」</p>
+        </div>
+        <div style="background:#fff;border:1px solid #E8E8EB;border-top:3px solid #A4E6C7;border-radius:1.25rem;padding:2rem 1.5rem;box-shadow:0 0 1.5rem rgba(56,56,116,0.1);transition:transform .2s ease;" style-hover="transform:translateY(-4px);">
+          <div style="font-family:'Manrope',sans-serif;font-size:0.6875rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">For Member</div>
+          <h3 style="font-size:1.0625rem;font-weight:600;color:#141432;margin:0.5rem 0 0.75rem;">メンバー</h3>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.7;margin:0 0 1rem;">目標が100セルに分解され、毎日何をすべきか迷わない。月次の振り返りと成長ハイライトでモチベーションが続きます。</p>
+          <p style="font-size:0.8125rem;color:#9393A1;font-style:italic;border-left:2px solid #E8E8EB;padding-left:0.75rem;margin:0;">「成長を実感できるようになった」</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREENS ===== -->
+  <section style="padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:900px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Screens</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">実際の画面で、イメージする。</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;">
+        <div style="aspect-ratio:16/9;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">DASHBOARD</div>
+        <div style="aspect-ratio:16/9;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">HYPER MANDALART EDIT / 100セル (10×10)</div>
+        <div style="aspect-ratio:16/9;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);background:repeating-linear-gradient(135deg,#F2F2F2 0 14px,#ededf2 14px 28px);display:flex;align-items:center;justify-content:center;color:#9393A1;font-family:'Manrope',monospace;font-size:0.75rem;letter-spacing:0.06em;">1ON1 LOG</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing" style="background:#F9F9F9;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:960px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Pricing</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">規模に合わせたプラン。</h2>
+        <p style="font-size:1rem;color:#626276;max-width:640px;margin:0.75rem auto 0;line-height:1.7;">価格は1ユーザーあたり・月額。詳細はお問い合わせください。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;align-items:start;">
+
+        <div style="{{ starterStyle }}">
+          <sc-if value="{{ starterFeat }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-0.75rem;left:50%;transform:translateX(-50%);background:#5363B4;color:#fff;border-radius:100px;padding:0.25rem 1rem;font-size:0.75rem;font-weight:600;white-space:nowrap;">おすすめ</span></sc-if>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.875rem;font-weight:600;color:#626276;">Starter</div>
+          <div style="font-size:0.8125rem;color:#9393A1;margin-top:0.25rem;">〜50名の組織に</div>
+          <div style="font-family:'Manrope',sans-serif;font-size:2.5rem;font-weight:700;color:#141432;margin:1rem 0 0.25rem;">¥480</div>
+          <div style="font-size:0.75rem;color:#9393A1;margin-bottom:1.5rem;">/ ユーザー・月</div>
+          <ul style="list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-direction:column;gap:0.625rem;text-align:left;flex:1;">
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>ハイパーマンダラート目標管理</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>1on1ミーティング管理</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>基本分析ダッシュボード</li>
+          </ul>
+          <a href="#contact" style="display:inline-flex;align-items:center;justify-content:center;border:1px solid #141432;border-radius:0.5rem;background:#fff;color:#141432;padding:0.75rem 1.5rem;font-size:0.9375rem;font-weight:500;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#141432;color:#fff;">相談する</a>
+        </div>
+
+        <div style="{{ bizStyle }}">
+          <sc-if value="{{ bizFeat }}" hint-placeholder-val="{{ true }}"><span style="position:absolute;top:-0.75rem;left:50%;transform:translateX(-50%);background:#5363B4;color:#fff;border-radius:100px;padding:0.25rem 1rem;font-size:0.75rem;font-weight:600;white-space:nowrap;">おすすめ</span></sc-if>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.875rem;font-weight:600;color:#626276;">Business</div>
+          <div style="font-size:0.8125rem;color:#9393A1;margin-top:0.25rem;">51〜300名の組織に</div>
+          <div style="font-family:'Manrope',sans-serif;font-size:2.5rem;font-weight:700;color:#141432;margin:1rem 0 0.25rem;">¥780</div>
+          <div style="font-size:0.75rem;color:#9393A1;margin-bottom:1.5rem;">/ ユーザー・月</div>
+          <ul style="list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-direction:column;gap:0.625rem;text-align:left;flex:1;">
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>Starterの全機能</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>AIアイスブレイクテーマ提案</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>Outlook・Slack連携</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>部署横断の成長分析</li>
+          </ul>
+          <a href="#contact" style="display:inline-flex;align-items:center;justify-content:center;border:1px solid #141432;border-radius:0.5rem;background:#141432;color:#fff;padding:0.75rem 1.5rem;font-size:0.9375rem;font-weight:500;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#fff;color:#141432;">相談する</a>
+        </div>
+
+        <div style="{{ entStyle }}">
+          <sc-if value="{{ entFeat }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-0.75rem;left:50%;transform:translateX(-50%);background:#5363B4;color:#fff;border-radius:100px;padding:0.25rem 1rem;font-size:0.75rem;font-weight:600;white-space:nowrap;">おすすめ</span></sc-if>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.875rem;font-weight:600;color:#626276;">Enterprise</div>
+          <div style="font-size:0.8125rem;color:#9393A1;margin-top:0.25rem;">301名以上の組織に</div>
+          <div style="font-family:'Manrope',sans-serif;font-size:2.5rem;font-weight:700;color:#141432;margin:1rem 0 0.25rem;">個別</div>
+          <div style="font-size:0.75rem;color:#9393A1;margin-bottom:1.5rem;">お見積り</div>
+          <ul style="list-style:none;padding:0;margin:0 0 1.5rem;display:flex;flex-direction:column;gap:0.625rem;text-align:left;flex:1;">
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>Businessの全機能</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>SSO・RBAC・監査対応</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>データ移行・導入支援</li>
+            <li style="display:flex;gap:0.5rem;font-size:0.875rem;color:#626276;"><span style="color:#7BDBAD;font-weight:700;">✓</span>専任サポート</li>
+          </ul>
+          <a href="#contact" style="display:inline-flex;align-items:center;justify-content:center;border:1px solid #141432;border-radius:0.5rem;background:#fff;color:#141432;padding:0.75rem 1.5rem;font-size:0.9375rem;font-weight:500;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:#141432;color:#fff;">相談する</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" style="padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:720px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:clamp(2rem,4vw,3rem);">
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">FAQ</div>
+        <h2 style="font-size:clamp(1.375rem,3vw,1.75rem);font-weight:700;letter-spacing:0.02em;color:#141432;margin:0.75rem 0 0;">よくあるご質問。</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:0.75rem;">
+        <details style="border:1px solid #E8E8EB;border-radius:0.5rem;padding:1.25rem 1.5rem;">
+          <summary style="list-style:none;cursor:pointer;font-weight:600;font-size:0.9375rem;color:#141432;display:flex;justify-content:space-between;align-items:center;gap:1rem;">導入までどれくらいかかりますか？<span style="color:#9393A1;font-size:1.25rem;line-height:1;">+</span></summary>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.8;margin:0.875rem 0 0;">組織規模や移行データの量によりますが、標準的には数週間で開始できます。Enterpriseでは導入支援・データ移行を専任でサポートします。</p>
+        </details>
+        <details style="border:1px solid #E8E8EB;border-radius:0.5rem;padding:1.25rem 1.5rem;">
+          <summary style="list-style:none;cursor:pointer;font-weight:600;font-size:0.9375rem;color:#141432;display:flex;justify-content:space-between;align-items:center;gap:1rem;">セキュリティは大丈夫ですか？<span style="color:#9393A1;font-size:1.25rem;line-height:1;">+</span></summary>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.8;margin:0.875rem 0 0;">Microsoft Azure 上で運用し、Azure AD（MSAL）認証・SSO・HTTPS通信・ロールベースアクセス制御（RBAC）で保護します。</p>
+        </details>
+        <details style="border:1px solid #E8E8EB;border-radius:0.5rem;padding:1.25rem 1.5rem;">
+          <summary style="list-style:none;cursor:pointer;font-weight:600;font-size:0.9375rem;color:#141432;display:flex;justify-content:space-between;align-items:center;gap:1rem;">既存データを移行できますか？<span style="color:#9393A1;font-size:1.25rem;line-height:1;">+</span></summary>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.8;margin:0.875rem 0 0;">CSV目標インポートに対応しています。移行の範囲や手順はお問い合わせください。Enterpriseでは専任でサポートします。</p>
+        </details>
+        <details style="border:1px solid #E8E8EB;border-radius:0.5rem;padding:1.25rem 1.5rem;">
+          <summary style="list-style:none;cursor:pointer;font-weight:600;font-size:0.9375rem;color:#141432;display:flex;justify-content:space-between;align-items:center;gap:1rem;">AIはどんな場面で使えますか？<span style="color:#9393A1;font-size:1.25rem;line-height:1;">+</span></summary>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.8;margin:0.875rem 0 0;">1on1アイスブレイクのテーマ自動提案に活用できます。予定やリマインド、お知らせの通知はOutlookカレンダーとSlackの両方に連携して届けられます。</p>
+        </details>
+        <details style="border:1px solid #E8E8EB;border-radius:0.5rem;padding:1.25rem 1.5rem;">
+          <summary style="list-style:none;cursor:pointer;font-weight:600;font-size:0.9375rem;color:#141432;display:flex;justify-content:space-between;align-items:center;gap:1rem;">スマートフォンでも使えますか？<span style="color:#9393A1;font-size:1.25rem;line-height:1;">+</span></summary>
+          <p style="font-size:0.875rem;color:#626276;line-height:1.8;margin:0.875rem 0 0;">レスポンシブ対応で、PC・タブレット・スマートフォンのいずれからも利用できます。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section style="background:linear-gradient(135deg,#383874 0%,#5363B4 50%,#758BFD 100%);color:#fff;text-align:center;padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:560px;margin:0 auto;">
+      <h2 style="font-size:clamp(1.5rem,3.5vw,2rem);font-weight:700;margin:0 0 0.875rem;">まずは、お気軽にご相談ください。</h2>
+      <p style="font-size:1rem;opacity:0.85;line-height:1.8;margin:0 0 1.75rem;">目標と1on1をひと続きにする組織成長プラットフォーム。資料請求・デモのご相談を承ります。</p>
+      <a href="#contact" style="display:inline-flex;align-items:center;justify-content:center;border:1px solid #fff;border-radius:0.5rem;background:#fff;color:#141432;padding:0.875rem 2rem;font-size:1rem;font-weight:500;letter-spacing:0.04em;text-decoration:none;transition:color .15s ease,background-color .15s ease;" style-hover="background:transparent;color:#fff;">お問い合わせ</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" style="padding:clamp(3.5rem,7vw,5rem) clamp(1rem,4vw,1.5rem);">
+    <div style="max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;align-items:start;">
+      <div>
+        <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#5363B4;">Contact</div>
+        <h2 style="font-size:clamp(1.25rem,2.6vw,1.5rem);font-weight:700;color:#141432;margin:0.75rem 0 0.75rem;">お問い合わせ</h2>
+        <p style="font-size:1rem;color:#626276;line-height:1.8;margin:0 0 1.75rem;">従業員規模をお知らせください。規模に合わせたプランと活用イメージをご案内します。</p>
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <span style="width:2.5rem;height:2.5rem;border-radius:50%;background:#F1F3FF;color:#5363B4;display:inline-flex;align-items:center;justify-content:center;font-weight:700;">@</span>
+            <div><div style="font-size:0.75rem;color:#9393A1;">メール</div><div style="font-size:0.9375rem;color:#141432;">contact@mandalart.example</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <span style="width:2.5rem;height:2.5rem;border-radius:50%;background:#F1F3FF;color:#5363B4;display:inline-flex;align-items:center;justify-content:center;font-weight:700;">☎</span>
+            <div><div style="font-size:0.75rem;color:#9393A1;">受付時間</div><div style="font-size:0.9375rem;color:#141432;">平日 10:00–18:00</div></div>
+          </div>
+        </div>
+      </div>
+      <form style="background:#fff;border:1px solid #E8E8EB;border-radius:1.25rem;box-shadow:0 0 4px rgba(0,0,0,0.1);padding:2rem;display:flex;flex-direction:column;gap:1.125rem;" onSubmit="{{ onSubmit }}">
+        <div>
+          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.8125rem;font-weight:600;color:#141432;margin-bottom:0.375rem;">会社名<span style="background:#FD7C7C;color:#fff;font-size:0.625rem;padding:0.0625rem 0.375rem;border-radius:0.25rem;">必須</span></label>
+          <input type="text" placeholder="株式会社サンプル" style="width:100%;border:1px solid #EBEBEB;border-radius:0.5rem;padding:0.625rem 0.875rem;font-size:0.875rem;font-family:'Noto Sans JP',sans-serif;color:#141432;outline:none;transition:border-color .15s ease;" style-focus="border-color:#5363B4;">
+        </div>
+        <div>
+          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.8125rem;font-weight:600;color:#141432;margin-bottom:0.375rem;">お名前<span style="background:#FD7C7C;color:#fff;font-size:0.625rem;padding:0.0625rem 0.375rem;border-radius:0.25rem;">必須</span></label>
+          <input type="text" placeholder="山田 太郎" style="width:100%;border:1px solid #EBEBEB;border-radius:0.5rem;padding:0.625rem 0.875rem;font-size:0.875rem;font-family:'Noto Sans JP',sans-serif;color:#141432;outline:none;transition:border-color .15s ease;" style-focus="border-color:#5363B4;">
+        </div>
+        <div>
+          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.8125rem;font-weight:600;color:#141432;margin-bottom:0.375rem;">メールアドレス<span style="background:#FD7C7C;color:#fff;font-size:0.625rem;padding:0.0625rem 0.375rem;border-radius:0.25rem;">必須</span></label>
+          <input type="email" placeholder="taro@example.com" style="width:100%;border:1px solid #EBEBEB;border-radius:0.5rem;padding:0.625rem 0.875rem;font-size:0.875rem;font-family:'Noto Sans JP',sans-serif;color:#141432;outline:none;transition:border-color .15s ease;" style-focus="border-color:#5363B4;">
+        </div>
+        <div>
+          <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.8125rem;font-weight:600;color:#141432;margin-bottom:0.375rem;">従業員規模<span style="background:#FD7C7C;color:#fff;font-size:0.625rem;padding:0.0625rem 0.375rem;border-radius:0.25rem;">必須</span></label>
+          <select style="width:100%;border:1px solid #EBEBEB;border-radius:0.5rem;padding:0.625rem 0.875rem;font-size:0.875rem;font-family:'Noto Sans JP',sans-serif;color:#141432;outline:none;background:#fff;transition:border-color .15s ease;" style-focus="border-color:#5363B4;">
+            <option>〜50名</option>
+            <option>51〜300名</option>
+            <option>301名以上</option>
+          </select>
+        </div>
+        <div>
+          <label style="display:block;font-size:0.8125rem;font-weight:600;color:#141432;margin-bottom:0.375rem;">お問い合わせ内容</label>
+          <textarea rows="4" placeholder="ご相談内容をご記入ください" style="width:100%;border:1px solid #EBEBEB;border-radius:0.5rem;padding:0.625rem 0.875rem;font-size:0.875rem;font-family:'Noto Sans JP',sans-serif;color:#141432;outline:none;resize:vertical;transition:border-color .15s ease;" style-focus="border-color:#5363B4;"></textarea>
+        </div>
+        <button type="submit" style="border:1px solid #141432;border-radius:0.5rem;background:#141432;color:#fff;padding:0.875rem 2rem;font-size:1rem;font-weight:500;letter-spacing:0.04em;font-family:'Noto Sans JP',sans-serif;cursor:pointer;transition:color .15s ease,background-color .15s ease;" style-hover="background:#fff;color:#141432;">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer style="background:#141432;color:#B6B6C0;padding:clamp(3rem,5vw,4rem) clamp(1rem,4vw,1.5rem) 2rem;">
+    <div style="max-width:1100px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:2rem;">
+        <div>
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.875rem;">
+            <span style="width:1.6rem;height:1.6rem;border-radius:0.25rem;background:#5363B4;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-family:'Manrope',sans-serif;font-weight:700;font-size:0.9rem;">M</span>
+            <span style="font-family:'Manrope',sans-serif;font-weight:700;font-size:1.25rem;color:#fff;">Mandalart</span>
+          </div>
+          <p style="font-size:0.8125rem;line-height:1.8;margin:0;max-width:22rem;">目標・1on1・分析をひと続きにする、組織成長プラットフォーム。</p>
+        </div>
+        <div>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9393A1;margin-bottom:0.875rem;">Product</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#features" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">機能</a></li>
+            <li><a href="#usecases" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">活用シーン</a></li>
+            <li><a href="#pricing" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">料金</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9393A1;margin-bottom:0.875rem;">Support</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#faq" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">よくある質問</a></li>
+            <li><a href="#contact" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-family:'Manrope',sans-serif;font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9393A1;margin-bottom:0.875rem;">Company</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><a href="#top" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">会社概要</a></li>
+            <li><a href="#top" style="color:#B6B6C0;text-decoration:none;font-size:0.875rem;" style-hover="color:#fff;">プライバシー</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="border-top:1px solid #2A2A4A;margin-top:2.5rem;padding-top:1.5rem;font-family:'Manrope',sans-serif;font-size:0.75rem;color:#9393A1;">© 2026 Mandalart App. All rights reserved.</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;featuredPlan&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;default&quot;: &quot;ビジネス&quot;, &quot;options&quot;: [&quot;スターター&quot;, &quot;ビジネス&quot;, &quot;エンタープライズ&quot;], &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;料金&quot; },
+  &quot;showStats&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;ヒーロー&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const plan = this.props.featuredPlan || 'ビジネス';
+    const base = {
+      background: '#fff', border: '1px solid #E8E8EB', borderRadius: '1.25rem',
+      padding: '2.5rem 2rem', textAlign: 'center', position: 'relative',
+      display: 'flex', flexDirection: 'column'
+    };
+    const feat = { ...base, border: '1px solid #5363B4', boxShadow: '0 0 1.5rem rgba(56,56,116,0.1)' };
+    const pick = (name) => name === plan ? feat : base;
+    return {
+      showStats: this.props.showStats !== false,
+      starterStyle: pick('スターター'),
+      bizStyle: pick('ビジネス'),
+      entStyle: pick('エンタープライズ'),
+      starterFeat: plan === 'スターター',
+      bizFeat: plan === 'ビジネス',
+      entFeat: plan === 'エンタープライズ',
+      onSubmit: (e) => {
+        e.preventDefault();
+        const form = e.target;
+        const inputs = form.querySelectorAll('input');
+        const company = inputs[0].value.trim();
+        const personName = inputs[1].value.trim();
+        const email = inputs[2].value.trim();
+        const size = form.querySelector('select').value;
+        const message = form.querySelector('textarea').value.trim();
+        if (company.length && personName.length) {
+          console.log('inquiry', { company, personName, email, size, message });
+        }
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
